@@ -1,20 +1,109 @@
-<h1 align="center">Hi 👋, I'm Himesh Ganorkar</h1>
-<h3 align="center">✨ About Me :-</h3>
+```markdown
+<div align="center">
 
-- 🌱 I’m currently learning **Javascript,Python,AI & ML**
+# Hi, I'm Himesh Ganorkar 👋
 
-- 📝 All Of My Projects are Available at [https://github.com/Ganorkarhimesh](https://github.com/Ganorkarhimesh)
+### Computer Science Engineering Student | Aspiring Software Developer
 
-- 💬 Ask me about **HTML, CSS, JAVA, C**
+Building projects, learning new technologies, and solving problems through code.
 
-- 📫 How to reach me **ganorkarhimesh67@gmail.com**
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ganorkarhimesh)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ganorkarhimesh67@gmail.com)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/himeshganorkar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="himesh-ganorkar-650013336" height="30" width="40" /></a>
-<a href="https://instagram.com/himeshganorkar.io/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="himeshganorkar.io/" height="30" width="40" /></a>
-<a href="https://www.youtube.com/@PerkVers" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="https://www.youtube.com/@PerkVers" height="30" width="40" /></a>
+</div>
+
+---
+
+## 🚀 About Me
+
+- 🎓 B.Tech Computer Science Engineering student at **Ramdeobaba University, Nagpur**.
+- 💻 Interested in Software Development, Data Structures & Algorithms, and AI/ML.
+- 🌱 Currently strengthening my programming fundamentals and learning new technologies.
+- 🛠️ Building practical projects to improve my development skills.
+- 📊 Developed **SettleSense**, an AI-assisted payment and settlement reconciliation platform.
+- 🎯 Interested in software development internships, hackathons, and collaborative projects.
+
+---
+
+## 💻 Tech Stack
+
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+### Web Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css" />
+</p>
+
+### Tools & Technologies
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,streamlit" />
+</p>
+
+---
+
+## 📌 Featured Projects
+
+### 1. SettleSense
+**AI-Assisted Payment & Settlement Reconciliation Platform**
+
+- An independent project designed to help identify and investigate payment and settlement discrepancies.
+- Supports payment, settlement, and bank statement data reconciliation.
+- Highlights missing, delayed, duplicate, and amount-mismatch cases.
+- Includes discrepancy prioritization, evidence tracking, and audit capabilities.
+
+**Tech:** Python, Streamlit, Data Processing
+
+### 2. C++ & DSA Learning
+**Programming Fundamentals and Problem Solving**
+
+- Practicing C++ programming and problem-solving.
+- Learning Data Structures and Algorithms step by step.
+- Maintaining code examples and practice problems on GitHub.
+
+[Explore My Repositories](https://github.com/Ganorkarhimesh?tab=repositories)
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Ganorkarhimesh&show_icons=true&theme=github_dark&hide_border=true" />
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ganorkarhimesh&layout=compact&theme=github_dark&hide_border=true" />
+
+<br/>
+
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=Ganorkarhimesh&theme=github-dark-blue&hide_border=true" />
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="mailto:ganorkarhimesh67@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://github.com/Ganorkarhimesh">
+  <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 Learning. Building. Improving. 
+
+*Thanks for visiting my profile!*
+
+</div>
+```
