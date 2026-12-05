@@ -43,8 +43,6 @@ I'm a Computer Science Engineering student at **Ramdeobaba University, Nagpur**,
 ### `03` Beyond Coding
 
 **Technical Content Creator | @PerkVers**
-  <a href="https://www.youtube.com/@PerkVers?sub_confirmation=1" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Subscribe-%40PerkVers-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Subscribe PerkVers" />
 
 Creating technical content and developer resources focused on:
 
@@ -59,6 +57,8 @@ Creating technical content and developer resources focused on:
 - Building browser-based utilities and micro-SaaS tools.
 - Maintaining clean and reproducible documentation.
 
+<a href="https://www.youtube.com/@PerkVers?sub_confirmation=1" target="_blank" rel="noreferrer">
+<img src="https://img.shields.io/badge/Subscribe-%40PerkVers-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Subscribe PerkVers" />
 ---
 
 ### `04` GitHub Activity
