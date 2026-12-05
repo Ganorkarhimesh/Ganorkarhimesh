@@ -1,10 +1,8 @@
-<!-- HERO SECTION -->
+ <div align="center">
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:172554,100:0D1117&height=160&section=header&text=Himesh%20Ganorkar&fontSize=38&fontColor=00E5FF&animation=fadeIn" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:172554,100:312E81&height=180&section=header&text=Himesh%20Ganorkar&fontSize=42&fontColor=00E5FF&animation=fadeIn&fontAlignY=38" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2500&pause=900&color=00E5FF&center=true&vCenter=true&width=600&lines=Computer+Science+Engineering+Student;Aspiring+Software+Developer;Exploring+AI+%26+Machine+Learning;Building+Something+New+Every+Day" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2500&pause=900&color=00E5FF&center=true&vCenter=true&width=550&lines=Computer+Science+Engineering+Student;Aspiring+Software+Developer;Exploring+AI+%26+Cloud+Technologies;Building+Tools+%26+Digital+Experiences" />
 
 <br/>
 
@@ -15,86 +13,74 @@
 
 ---
 
-## 👨‍💻 About Me
+### `01` About Me
 
-- 🎓 B.Tech CSE student at Ramdeobaba University, Nagpur.
-- 💻 Interested in Software Development and Problem Solving.
-- 🌱 Learning C++, Python, JavaScript and AI/ML.
-- ⚡ Building practical projects and improving my coding skills.
-- 🎯 Aspiring Software Developer, looking for internship opportunities.
+I'm a Computer Science Engineering student at **Ramdeobaba University, Nagpur**, interested in software development, emerging technologies and building practical digital solutions.
+
+- 💻 Exploring Software Development and Problem Solving.
+- 🤖 Interested in AI, Machine Learning and Automation.
+- ☁️ Exploring Cloud Technologies and Developer Tools.
+- 🎯 Focused on developing skills for software engineering internships.
 
 ---
 
-## ⚙️ Tech Stack
+### `02` Tech Stack
 
 <div align="center">
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=cpp,python,java,js,c&theme=dark" />
+<img src="https://skillicons.dev/icons?i=cpp,c,java,python,js&theme=dark"/>
 
-**Web Development**
+**Web & Tools**
 
-<img src="https://skillicons.dev/icons?i=html,css&theme=dark" />
-
-**Tools & Platforms**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,streamlit&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,git,github,vscode,streamlit&theme=dark"/>
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+### `03` Beyond Coding
 
-### ◈ SettleSense
-**AI-Assisted Payment & Settlement Reconciliation**
+**Technical Content Creator | @PerkVers**
 
-- Identifies payment and settlement discrepancies.
-- Supports missing, delayed, duplicate and amount-mismatch detection.
-- Includes discrepancy tracking and audit features.
+Creating technical content and developer resources focused on:
 
-`Python` `Streamlit` `Data Processing`
+- Google Cloud & Arcade Lab Walkthroughs.
+- Copy-ready Cloud Shell & CLI Command Guides.
+- Full-Stack Web Utilities and Automation Scripts.
+- AI-Assisted Tools and Developer Resources.
 
-### ◈ C++ & DSA
-**My Programming and Problem-Solving Journey**
-
-- Practicing C++ programming.
-- Learning Data Structures and Algorithms.
-- Building a collection of coding solutions.
-
-[Explore All Projects →](https://github.com/Ganorkarhimesh?tab=repositories)
+**Core Responsibilities**
+- Testing and verifying commands for reliable execution.
+- Converting complex cloud tasks into step-by-step workflows.
+- Building browser-based utilities and micro-SaaS tools.
+- Maintaining clean and reproducible documentation.
 
 ---
 
-## 📊 GitHub Statistics
+### `04` GitHub Activity
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=Ganorkarhimesh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Ganorkarhimesh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF"/>
 
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ganorkarhimesh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF" />
-
-<br/>
-
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=Ganorkarhimesh&theme=tokyonight&hide_border=true&background=0D1117&ring=00E5FF&fire=8B5CF6" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ganorkarhimesh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF"/>
 
 </div>
 
 ---
 
-## 🤝 Connect With Me
+### `05` Let's Connect
 
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/Ganorkarhimesh)
 
-[![Email](https://img.shields.io/badge/Email-Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ganorkarhimesh67@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail)](mailto:ganorkarhimesh67@gmail.com)
 
-**Open to internships, collaborations and learning opportunities.**
+**Learning • Building • Creating**
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:172554,100:0D1117&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:172554,100:0D1117&height=90&section=footer" width="100%"/>
 
 </div>
