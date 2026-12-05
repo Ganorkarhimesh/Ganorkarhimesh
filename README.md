@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:172554,100:0D1117&height=160&section=header&text=Himesh%20Ganorkar&fontSize=38&fontColor=00E5FF&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2500&pause=900&color=00E5FF&center=true&vCenter=true&width=550&lines=Computer+Science+Engineering+Student;Aspiring+Software+Developer;Exploring+AI+%26+Cloud+Technologies;Building+Tools+%26+Digital+Experiences" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2500&pause=900&color=00E5FF&center=true&vCenter=true&width=550&lines=Computer+Science+Engineering+Student;Aspiring+Software+Developer;Content+Creator+%40PerkVerse+on+YouTube;Exploring+AI+%26+Cloud+Technologies;Building+Tools+%26+Digital+Experiences" />
 
 <br/>
 
