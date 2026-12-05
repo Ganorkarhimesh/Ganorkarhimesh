@@ -1,14 +1,12 @@
+<div align="center">
 
+<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:172554,100:0D1117&height=160&section=header&text=Himesh%20Ganorkar&fontSize=38&fontColor=00E5FF&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0D1117,50:172554,100:0D1117\&height=160\&section=header\&text=Himesh%20Ganorkar\&fontSize=38\&fontColor=00E5FF\&animation=fadeIn)" width="100%"/>
 
-\<div align="center">
+<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2500&pause=900&color=00E5FF&center=true&vCenter=true&width=550&lines=Computer+Science+Engineering+Student;Aspiring+Software+Developer;Exploring+AI+%26+Cloud+Technologies;Building+Tools+%26+Digital+Experiences](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=17\&duration=2500\&pause=900\&color=00E5FF\&center=true\&vCenter=true\&width=550\&lines=Computer+Science+Engineering+Student;Aspiring+Software+Developer;Exploring+AI+%26+Cloud+Technologies;Building+Tools+%26+Digital+Experiences)" />
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:172554,100:0D1117&height=160&section=header&text=Himesh%20Ganorkar&fontSize=38&fontColor=00E5FF&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0D1117,50:172554,100:0D1117\&height=160\&section=header\&text=Himesh%20Ganorkar\&fontSize=38\&fontColor=00E5FF\&animation=fadeIn)" width="100%"/>
+<br/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2500&pause=900&color=00E5FF&center=true&vCenter=true&width=550&lines=Computer+Science+Engineering+Student;Aspiring+Software+Developer;Exploring+AI+%26+Cloud+Technologies;Building+Tools+%26+Digital+Experiences](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=17\&duration=2500\&pause=900\&color=00E5FF\&center=true\&vCenter=true\&width=550\&lines=Computer+Science+Engineering+Student;Aspiring+Software+Developer;Exploring+AI+%26+Cloud+Technologies;Building+Tools+%26+Digital+Experiences)" />
-
-\<br/>
-
-\<a href="[https://github.com/Ganorkarhimesh](https://github.com/Ganorkarhimesh)">   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github)" /> \</a> \<a href="[https://www.linkedin.com/in/himeshganorkar/](https://www.linkedin.com/in/himeshganorkar/)">   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a> \<a href="mailto\:ganorkarhimesh67\@gmail.com">   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+<a href="[https://github.com/Ganorkarhimesh](https://github.com/Ganorkarhimesh)">   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github)" /> \</a> \<a href="[https://www.linkedin.com/in/himeshganorkar/](https://www.linkedin.com/in/himeshganorkar/)">   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a> \<a href="mailto\:ganorkarhimesh67\@gmail.com">   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
 
 \</div>
 
